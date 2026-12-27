@@ -1,0 +1,7 @@
+work/
+Game (ready to run)/
+English test build/
+*.zip
+*.iso
+*.fts
+__pycache__/

@@ -1,0 +1,99 @@
+﻿at	max	jp	en
+7ce48	15	メルトランディ	Meltrandi
+7ce5c	11	ゴースト	Ghosts
+7ce68	15	ゼントラーディ	Zentradi
+7ce7c	7	ヴラド	Vlad
+7ce84	7	リック	Rick
+7ce8c	15	他プレイヤー	Other Players
+7ce9c	15	デストロイド	Destroids
+7ceac	11	　ターン	 Turn
+7ceb8	7	友軍	Ally
+7d0d0	27	画面を占有出来ませんでした	Could not take over the screen
+7d0f0	39	ＤｉｒｅｃｔＸをインストールして下さい	Please install DirectX
+7d144	7	ＮＯ	NO
+7d14c	7	ＹＥＳ	YES
+7d154	19	上書きしますか？	Overwrite?
+7d174	19	ロードしますか？	Load this file?
+7d188	19	削除に失敗しました	Could not delete it
+7d1a8	15	削除しますか？	Delete this?
+7d20c	15	終了しますか？	Quit the game?
+7d388	51	ERROR !! 防御力＞攻撃力・・・佐藤まで連絡願います。	ERROR!! Defense is higher than attack
+7d3bc	19	が勝利しました。	 won.
+7d3d0	7	敵部隊	The enemy
+7d3d8	11	味方部隊	Our side
+7d3e4	19	が撤退しました。	 retreated.
+7d3fc	19	が戦闘に入ります。	 start to fight.
+7d410	3	と	 & 
+7d414	19	が全滅しました。	 was wiped out.
+7d428	11	敵部隊、	Enemy: 
+7d434	11	味方部隊、	Ally: 
+7d440	23	が戦闘に参加します。	 joins the battle.
+7d458	15	が現れました。	 appeared.
+7d468	15	敵援軍部隊、	Enemy backup: 
+7d478	15	味方援軍部隊、	Ally backup: 
+7d514	35	ハードディスクから起動して下さい	Please run it from the hard disk
+7d5d4	15	ＭＳゴシック	MS Gothic
+7dcc4	3	単	1
+7dcc8	3	複	2+
+7dccc	3	無	No
+7dcd0	3	∞	--
+7dd08	19	プレイヤー　ターン	Player Turn
+7dd1c	19	行動力が足りません	Not enough AP
+7dd30	7	消費	Cost
+7dd38	7	最短	Min
+7dd40	7	最長	Max
+7dd48	7	範囲	Area
+7dd50	7	対象	Who
+7dd58	7	個数	Qty
+7dd60	3	味	Al
+7dd64	3	敵	En
+7dd68	3	自	Me
+7dd6c	3	主	Hr
+7dd88	7	消費	Cost
+7dd90	7	最短	Min
+7dd98	7	最長	Max
+7dda0	7	範囲	Area
+7dda8	7	対象	Who
+7ddb0	7	個数	Qty
+7ddb8	3	味	Al
+7ddbc	3	敵	En
+7ddc0	3	自	Me
+7ddc4	3	主	Hr
+7ddc8	11	アイテム	Items
+7ddd4	7	スキル	Skills
+7dddc	3	－	- 
+7dde0	3	単	1
+7dde4	3	複	2+
+7dde8	15	を使用しました	 was used
+7de04	11	上がった	 
+7de10	11	上がった	 
+7de1c	11	上がった	 
+7de28	11	上がった	 
+7de34	11	上がった	 
+7de40	11	経験値が	EXP +
+7de4c	11	上がった	 
+7de58	31	効果が無いのでキャンセルします	It has no effect, so cancelled
+7de84	11	上がった	 
+7de90	11	上がった	 
+7de9c	15	」を生成した	' was created
+7dec0	31	効果が無いのでキャンセルします	It has no effect, so cancelled
+7dee0	11	を取得した	 acquired
+7df04	7	耐久力	HP
+7df0c	11	ｺｽﾄ／行動Ｐ	Cost / AP
+7df18	7	回避力	Evade
+7df20	7	防御力	Def.
+7df28	7	命中率	Hit %
+7df44	19	＜勝利条件＞\n　　	<TO WIN>\n    
+7df58	11	装甲排除	Eject armor
+7df64	7	ﾌｧｲﾀｰ	Fighter
+7df6c	7	ｶﾞｳｫｰｸ	GERWALK
+7df74	8	ﾊﾞﾄﾛｲﾄﾞ	Battroid
+7df7c	11	ｶﾞﾝﾄﾞﾛｲﾄﾞ	Gundroid
+7df88	11	ｻｳﾝﾄﾞﾌﾞｰｽﾀｰ	Sound Boost
+7e2f0	3	∞	--
+7e2f4	3	無	No
+7e2f8	3	範	Ar
+7e2fc	3	単	1
+7e324	19	同じ機体を選択した	Same machine chosen
+7e338	27	この面より先に配備される	Not available yet
+7e354	19	総戦績値が足りない	Not enough score

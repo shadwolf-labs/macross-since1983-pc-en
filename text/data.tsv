@@ -1,0 +1,919 @@
+﻿group	line	max	jp	en
+ITEM/ITEM	0	20	ロウリペア	Low Repair
+ITEM/ITEM	1	20	ハイリペア	High Repair
+ITEM/ITEM	2	20	フルリペア	Full Repair
+ITEM/ITEM	3	20	ディフェンス＋	Defense+
+ITEM/ITEM	4	20	ディフェンス＋＋	Defense++
+ITEM/ITEM	5	20	フルマガジン	Full Magazine
+ITEM/ITEM	6	20	ハイスピード	High Speed
+ITEM/ITEM	7	20	ファイターズハイ	Fighter's High
+ITEM/ITEM	8	20	マニュアル(指揮力)	Manual (Command)
+ITEM/ITEM	9	20	マニュアル(行動力)	Manual (Action)
+ITEM/ITEM	10	20	マニュアル(精度)	Manual (Accuracy)
+ITEM/ITEM	11	20	マニュアル(回避)	Manual (Evasion)
+ITEM/ITEM	12	20	ノーマルテキスト	Normal Text
+ITEM/ITEM	13	20	マニュアル（レベル）	Manual (Level)
+ITEM/ITEM	14	20	テキスト（バルカン）	Text (Vulcan)
+ITEM/ITEM	15	20	テキスト（ミサイル）	Text (Missile)
+ITEM/ITEM	16	20	テキスト（ビーム）	Text (Beam)
+ITEM/ITEM	17	20	テキスト（格闘）	Text (Melee)
+ITEM/ITEM	18	20	テキスト（防御）	Text (Defense)
+ITEM/ITEM	19	20	スペシャルスキル１	Special Skill 1
+ITEM/ITEM	20	20	スペシャルスキル２	Special Skill 2
+ITEM/ITEM	21	20	スペシャルスキル３	Special Skill 3
+ITEM/ITEM	22	20	スペシャルスキル４	Special Skill 4
+ITEM/ITEM	23	20	スペシャルスキル５	Special Skill 5
+ITEM/ITEM	24	20	スペシャルスキル６	Special Skill 6
+ITEM/ITEM	25	20	スペシャルスキル７	Special Skill 7
+ITEM/ITEM	26	20	スペシャルスキル８	Special Skill 8
+ITEM/ITEM	27	20	スペシャルスキル９	Special Skill 9
+ITEM/ITEM	28	20	スペシャルスキル１０	Special Skill 10
+ITEM/ITEM	29	20	スペシャルスキル１１	Special Skill 11
+ITEM/ITEM2	0	45	ﾕﾆｯﾄの損傷を少し修復する	Repairs a little of a unit's damage
+ITEM/ITEM2	1	45	ﾕﾆｯﾄの損傷をかなり修復する	Repairs most of a unit's damage
+ITEM/ITEM2	2	45	ﾕﾆｯﾄの損傷を全て修復する	Repairs all of a unit's damage
+ITEM/ITEM2	3	45	１ﾀｰﾝ中、ﾕﾆｯﾄの防御力を少し上げる	Raises a unit's defense a bit for 1 turn
+ITEM/ITEM2	4	45	１ﾀｰﾝ中、ﾕﾆｯﾄの防御力をかなり上げる	Raises a unit's defense a lot for 1 turn
+ITEM/ITEM2	5	45	全ての武器の残弾を満タンまで補充する	Refills the ammo of every weapon
+ITEM/ITEM2	6	45	１ﾀｰﾝ中、機体の機動力・反応力を上げる	Machine's mobility and reaction up for 1 turn
+ITEM/ITEM2	7	45	１ﾀｰﾝ中、ﾊﾟｲﾛｯﾄの行動力・精度・回避力を上がる	Pilot's action/accuracy/evasion up, 1 turn
+ITEM/ITEM2	8	45	主人公の指揮力を上げる	Raises the hero's command
+ITEM/ITEM2	9	45	ｷｬﾗｸﾀの行動力を上げる	Raises a character's action
+ITEM/ITEM2	10	45	ｷｬﾗｸﾀの精度を上げる	Raises a character's accuracy
+ITEM/ITEM2	11	45	ｷｬﾗｸﾀの回避力を上げる	Raises a character's evasion
+ITEM/ITEM2	12	45	ｷｬﾗｸﾀの経験値を上げる	Raises a character's EXP
+ITEM/ITEM2	13	45	ｷｬﾗｸﾀのﾚﾍﾞﾙを上げる	Raises a character's level
+ITEM/ITEM2	14	45	ｷｬﾗｸﾀのﾊﾞﾙｶﾝ特性経験値を上げる	Raises a character's vulcan skill EXP
+ITEM/ITEM2	15	45	ｷｬﾗｸﾀのﾐｻｲﾙ特性経験値を上げる	Raises a character's missile skill EXP
+ITEM/ITEM2	16	45	ｷｬﾗｸﾀのﾋﾞｰﾑ特性経験値を上げる	Raises a character's beam skill EXP
+ITEM/ITEM2	17	45	ｷｬﾗｸﾀの格闘特性経験値を上げる	Raises a character's melee skill EXP
+ITEM/ITEM2	18	45	ｷｬﾗｸﾀの防御特性経験値を上げる	Raises a character's defense skill EXP
+ITEM/ITEM2	19	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	20	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	21	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	22	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	23	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	24	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	25	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	26	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	27	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	28	45	スキルを会得する	Teaches a skill
+ITEM/ITEM2	29	45	スキルを会得する	Teaches a skill
+ITEM/ITEM3	0	40	耐久力が25回復した	Restored 25 HP
+ITEM/ITEM3	1	40	耐久力が50回復した	Restored 50 HP
+ITEM/ITEM3	2	40	耐久力が全て回復した	Restored all HP
+ITEM/ITEM3	3	40	防御力が10上がった	Defense went up by 10
+ITEM/ITEM3	4	40	防御力が20上がった	Defense went up by 20
+ITEM/ITEM3	5	40	すべての武器の残弾が補充された	All weapons were refilled
+ITEM/ITEM3	6	40	機体の機動力・反応力が10上がった	Mobility and reaction went up by 10
+ITEM/ITEM3	7	40	ﾊﾟｲﾛｯﾄの行動力・精度・回避力が10上がった	Action, accuracy, evasion went up by 10
+ITEM/ITEM3	8	40	指揮力が	Command +
+ITEM/ITEM3	9	40	ｷｬﾗｸﾀの行動力が	Action +
+ITEM/ITEM3	10	40	ｷｬﾗｸﾀの精度が	Accuracy +
+ITEM/ITEM3	11	40	ｷｬﾗｸﾀの回避力が	Evasion +
+ITEM/ITEM3	12	40	ｷｬﾗｸﾀの経験値が	EXP +
+ITEM/ITEM3	13	40	ｷｬﾗｸﾀのﾚﾍﾞﾙが１上がった	Level went up by 1
+ITEM/ITEM3	14	40	ｷｬﾗｸﾀのﾊﾞﾙｶﾝ特性	Vulcan skill 
+ITEM/ITEM3	15	40	ｷｬﾗｸﾀのﾐｻｲﾙ特性	Missile skill 
+ITEM/ITEM3	16	40	ｷｬﾗｸﾀのﾋﾞｰﾑ特性	Beam skill 
+ITEM/ITEM3	17	40	ｷｬﾗｸﾀの格闘特性	Melee skill 
+ITEM/ITEM3	18	40	ｷｬﾗｸﾀの防御特性	Defense skill 
+ITEM/ITEM3	19	40	スキル「APダウン＋」を会得した	Learned the skill 'AP Down+'
+ITEM/ITEM3	20	40	スキル「APムーブ＋」を会得した	Learned the skill 'AP Move+'
+ITEM/ITEM3	21	40	スキル「ついてこいＬｖ２」を会得した	Learned the skill 'Follow Me Lv2'
+ITEM/ITEM3	22	40	スキル「スキルアップ＋」を会得した	Learned the skill 'Skill Up+'
+ITEM/ITEM3	23	40	スキル「ステータスアップ＋」を会得した	Learned the skill 'Status Up+'
+ITEM/ITEM3	24	40	スキル「ドッヂ＋」を会得した	Learned the skill 'Dodge+'
+ITEM/ITEM3	25	40	スキル「ヒット＋」を会得した	Learned the skill 'Hit+'
+ITEM/ITEM3	26	40	スキル「クリティカル＋」を会得した	Learned the skill 'Critical+'
+ITEM/ITEM3	27	40	スキル「EXPゲット＋」を会得した	Learned the skill 'EXP Get+'
+ITEM/ITEM3	28	40	スキル「レアメイキング」を会得した	Learned the skill 'Rare Making'
+ITEM/ITEM3	29	40	スキル「ブレス」を会得した	Learned the skill 'Bless'
+ITEM/SKILL	0	16	APムーブ	AP Move
+ITEM/SKILL	1	16	APムーブ＋	AP Move+
+ITEM/SKILL	2	16	ついてこいＬｖ１	Follow Me Lv1
+ITEM/SKILL	3	16	ついてこいＬｖ２	Follow Me Lv2
+ITEM/SKILL	4	16	ｽｷﾙｱｯﾌﾟ	Skill Up
+ITEM/SKILL	5	16	ｽｷﾙｱｯﾌﾟ＋	Skill Up+
+ITEM/SKILL	6	16	ｽﾃｰﾀｽｱｯﾌﾟ	Status Up
+ITEM/SKILL	7	16	ｽﾃｰﾀｽｱｯﾌﾟ＋	Status Up+
+ITEM/SKILL	8	16	ドッヂ	Dodge
+ITEM/SKILL	9	16	ドッヂ＋	Dodge+
+ITEM/SKILL	10	16	ヒット	Hit
+ITEM/SKILL	11	16	ヒット＋	Hit+
+ITEM/SKILL	12	16	クリティカル	Critical
+ITEM/SKILL	13	16	クリティカル＋	Critical+
+ITEM/SKILL	14	16	EXPゲット	EXP Get
+ITEM/SKILL	15	16	EXPゲット＋	EXP Get+
+ITEM/SKILL	16	16	APダウン	AP Down
+ITEM/SKILL	17	16	APダウン＋	AP Down+
+ITEM/SKILL	18	16	レアメイキング	Rare Making
+ITEM/SKILL	19	16	ブレス	Bless
+ITEM/SKILL2	0	87	現行動ポイントの1.5倍を他ユニットに与える。その代償として主人公の行動ポイントは０になる	Gives another unit 1.5 times the hero's current AP. The hero's own AP drops to 0.
+ITEM/SKILL2	1	87	現行動ポイントの１倍を他ユニットに与える。その代償として主人公の行動ポイントは０になる	Gives another unit as much AP as the hero has now. The hero's own AP drops to 0.
+ITEM/SKILL2	2	87	ステージ中、竜馬の指揮力を上げる	Raises Ryoma's command for this stage
+ITEM/SKILL2	3	87	ステージ中、竜馬の指揮力を上げる	Raises Ryoma's command for this stage
+ITEM/SKILL2	4	87	１ターンの間、すべての特性レベルを１上げる	Raises every skill level by 1 for 1 turn
+ITEM/SKILL2	5	87	１ターンの間、すべての特性レベルを４上げる	Raises every skill level by 4 for 1 turn
+ITEM/SKILL2	6	87	１ターンの間、行動力、精度、回避力を１０上げる	Raises action, accuracy and evasion by 10 for 1 turn
+ITEM/SKILL2	7	87	１ターンの間、行動力、精度、回避力を２０上げる	Raises action, accuracy and evasion by 20 for 1 turn
+ITEM/SKILL2	8	87	１ターンの間、攻撃を受ける時の命中率を２５％下げる	Enemies are 25% less likely to hit you for 1 turn
+ITEM/SKILL2	9	87	１ターンの間、敵の攻撃を１００％の確率で避ける	Dodges every enemy attack for 1 turn
+ITEM/SKILL2	10	87	１ターンの間、攻撃時の命中率を２５％上げる	Raises your hit rate by 25% for 1 turn
+ITEM/SKILL2	11	87	１ターンの間、攻撃時の命中率を１００％にする	Makes your hit rate 100% for 1 turn
+ITEM/SKILL2	12	87	１ターンの間、クリティカルの発生率を１０％上げる	Raises your critical rate by 10% for 1 turn
+ITEM/SKILL2	13	87	１ターンの間、クリティカルの発生率を２０％上げる	Raises your critical rate by 20% for 1 turn
+ITEM/SKILL2	14	87	１ターンの間、取得する経験値を２倍にする	Doubles the EXP you get for 1 turn
+ITEM/SKILL2	15	87	１ターンの間、取得する経験値を２倍にする	Doubles the EXP you get for 1 turn
+ITEM/SKILL2	16	87	３ターンの間、敵の行動ポイントを半分にする	Halves the enemy's AP for 3 turns
+ITEM/SKILL2	17	87	３ターンの間、敵の行動ポイントを半分にする	Halves the enemy's AP for 3 turns
+ITEM/SKILL2	18	87	レアアイテムをひとつ生成する	Creates one rare item
+ITEM/SKILL2	19	87	１ターンの間、ｽｷﾙｱｯﾌﾟ+、ｽﾃｰﾀｽｱｯﾌﾟ+、ﾄﾞｯﾁﾞ+、ﾋｯﾄ+、ｸﾘﾃｨｶﾙ+、EXPｹﾞｯﾄ+、が同時に発動する	Skill Up+, Status Up+, Dodge+, Hit+, Critical+ and EXP Get+ all at once for 1 turn
+ITEM/SKILL3	0	40	行動ポイントが	AP +
+ITEM/SKILL3	1	40	行動ポイントが	AP +
+ITEM/SKILL3	2	40	この面の間、指揮力が１０プラスされます	Command is raised by 10 for this stage
+ITEM/SKILL3	3	40	この面の間、指揮力が最大になります	Command is at its highest for this stage
+ITEM/SKILL3	4	40	すべての特性レベルが１上がった	All skill levels went up by 1
+ITEM/SKILL3	5	40	すべての特性レベルが４上がった	All skill levels went up by 4
+ITEM/SKILL3	6	40	行動力、精度、回避力が１０プラスされます	Action, accuracy, evasion raised by 10
+ITEM/SKILL3	7	40	行動力、精度、回避力が２０プラスされます	Action, accuracy, evasion raised by 20
+ITEM/SKILL3	8	40	攻撃回避率がアップ	Your evasion rate is up
+ITEM/SKILL3	9	40	攻撃回避率が１００％になります	Your evasion rate is now 100%
+ITEM/SKILL3	10	40	攻撃命中率がアップ	Your hit rate is up
+ITEM/SKILL3	11	40	攻撃命中率が１００％になります	Your hit rate is now 100%
+ITEM/SKILL3	12	40	クリティカル率アップ	Your critical rate is up
+ITEM/SKILL3	13	40	クリティカル率が大幅アップ	Your critical rate is way up
+ITEM/SKILL3	14	40	入手経験値が２倍になります	The EXP you get is doubled
+ITEM/SKILL3	15	40	入手経験値が２倍になります	The EXP you get is doubled
+ITEM/SKILL3	16	40	敵の行動ポイントを半分にした	The enemy's AP was halved
+ITEM/SKILL3	17	40	敵の行動ポイントを半分にした	The enemy's AP was halved
+ITEM/SKILL3	18	40	アイテム「	Item '
+ITEM/SKILL3	19	40	@	@
+VICTORY/VICTORY	0	83	敵斥候本隊の撃破\n    敵の全滅	Destroy the main scouting unit\n    Or wipe out the enemy
+VICTORY/VICTORY	1	83	ｾﾞﾝﾄﾗｰﾃﾞｨ指揮部隊の撃破\n    敵の全滅	Destroy the Zentradi command unit\n    Or wipe out the enemy
+VICTORY/VICTORY	2	83	主砲発射までの時間、敵の攻撃を耐える	Hold out until the main gun fires
+VICTORY/VICTORY	3	83	敵の全滅	Wipe out the enemy
+VICTORY/VICTORY	4	83	一定時間内に敵を撤退させる	Make the enemy retreat within the time limit
+VICTORY/VICTORY	5	83	ﾃﾞｽﾄﾛｲﾄﾞ指揮部隊を撃破する	Destroy the Destroid command unit
+VICTORY/VICTORY	6	83	敵の全滅\n＜敗北条件＞\n    PlaneTV!隊が撃破される	Wipe out the enemy\n<YOU LOSE IF>\n    The PlaneTV! squad is destroyed
+VICTORY/VICTORY	7	83	敵の全滅\n＜敗北条件＞\n    ﾐﾙﾃﾞｨﾝ機が撃破される	Wipe out the enemy\n<YOU LOSE IF>\n    Mildin's machine is destroyed
+VICTORY/VICTORY	8	83	ｴﾚﾆｱ艦の撃破\n    敵の全滅	Destroy Elenia's ship\n    Or wipe out the enemy
+VICTORY/VICTORY	9	83	敵の全滅	Wipe out the enemy
+VICTORY/VICTORY	10	83	ｴﾚﾆｱ機を撃破する	Destroy Elenia's machine
+VICTORY/VICTORY	11	83	YF-21を撃破する	Destroy the YF-21
+VICTORY/VICTORY	12	83	ﾅﾃﾞｱ部隊を撃破する	Destroy Nadea's squad
+VICTORY/VICTORY	13	83	ﾃﾞｽﾄﾛｲﾄﾞ指揮部隊を撃破する	Destroy the Destroid command unit
+VICTORY/VICTORY	14	83	ｾﾞﾝﾄﾗｰﾃﾞｨ指揮部隊の撃破\n    敵の全滅\n＜敗北条件＞\n    ﾏｸﾛｽが大気圏突入を開始する	Destroy command unit or all enemies\n<YOU LOSE IF>\n    Macross enters atmosphere
+VICTORY/VICTORY	15	83	ﾙﾁｱﾉならびにﾅﾃﾞｱ部隊を撃破する	Destroy Luciano's and Nadea's squads
+VICTORY/VICTORY	16	83	敵の全滅	Wipe out the enemy
+VICTORY/VICTORY	17	83	ﾏｸﾛｽが要塞に突入するまで生き残る	Survive until the Macross charges into\n    the fortress
+VICTORY/VICTORY	18	83	ｳﾞﾗﾄﾞ=ﾃﾞｨｻﾞﾙｽまで到達する	Reach Vlad Dizarus
+VICTORY/VICTORY	19	83	ｳﾞﾗﾄﾞ=ﾃﾞｨｻﾞﾙｽを撃破する	Destroy Vlad Dizarus
+MACHINE		20	ﾒﾀﾙｻｲﾚｰﾝ	Metal Siren
+MACHINE		20	VF-11D改	VF-11D Kai
+MACHINE		20	VF-11MAXL改	VF-11MAXL Kai
+MACHINE		20	VF-17T改	VF-17T Kai
+MACHINE		20	VF-19改	VF-19 Kai
+MACHINE		20	VF-22S改	VF-22S Kai
+MACHINE		20	ｽﾊﾟﾙﾀﾝ	Spartan
+MACHINE		20	ﾌｧﾗﾝｸｽ	Phalanx
+MACHINE		20	ﾌｧﾗﾝｸｽ改	Phalanx Kai
+MACHINE		20	ﾃﾞｨﾌｪﾝﾀﾞｰ	Defender
+MACHINE		20	ﾃﾞｨﾌｪﾝﾀﾞｰEX	Defender EX
+MACHINE		20	ﾄﾏﾎｰｸ	Tomahawk
+MACHINE		20	ﾄﾏﾎｰｸⅡ	Tomahawk II
+MACHINE		20	ﾓﾝｽﾀｰ	Monster
+MACHINE		20	ｼﾞｬｲｱﾝﾄﾓﾝｽﾀｰ	Giant Monster
+MACHINE		20	空戦ﾎﾟｯﾄﾞ	Fighter Pod
+MACHINE		20	ﾘｶﾞｰﾄﾞ	Regult
+MACHINE		20	ﾘｶﾞｰﾄﾞ小型ﾐｻｲﾙﾎﾟｯﾄﾞ	Regult Lt. Missile
+MACHINE		20	ﾘｶﾞｰﾄﾞ大型ﾐｻｲﾙﾎﾟｯﾄﾞ	Regult Hvy. Missile
+MACHINE		20	ﾘｶﾞｰﾄﾞ偵察ﾎﾟｯﾄﾞ	Regult Recon Pod
+MACHINE		20	ｸﾞﾗｰｼﾞ	Glaug
+MACHINE		20	ｸﾞﾗｰｼﾞ空戦ﾌﾞｰｽﾀｰ	Glaug + Booster
+MACHINE		20	ﾇｰｼﾞｬﾃﾞﾙ･ｶﾞｰ	Nousjadeul-Ger
+MACHINE		20	ｸｧﾄﾞﾗﾝ･ﾛｰ	Queadluun-Rau
+MACHINE		20	ｷﾞｶﾞﾒｯｼｭS	Gigamesh S
+MACHINE		20	ｷﾞｶﾞﾒｯｼｭF	Gigamesh F
+MACHINE		20	ｾﾞﾝﾄﾗｰﾃﾞｨﾊﾟﾜｰﾄﾞｽｰﾂ	Zentradi P. Suit
+MACHINE		20	ﾒﾙﾄﾗﾝﾃﾞｨﾊﾟﾜｰﾄﾞｽｰﾂ	Meltrandi P. Suit
+MACHINE		20	ｻｰﾗｲﾄﾞ	Therride
+MACHINE		20	戦闘ﾎﾟｯﾄﾞ	Battle Pod
+MACHINE		20	ｼｭﾙｹﾝ･ｳｰ	Shurken-Wu
+MACHINE		20	ｷﾞﾙｰｻﾞﾌﾘｰ	Gilusafree
+MACHINE		20	ﾐｯｸ･ﾋﾟｯﾄﾞ	Mic Pid
+MACHINE		20	EXｸﾞﾗｰｼﾞ	EX Glaug
+MACHINE		20	ﾏｸﾞｾﾞﾐｸﾞ･ﾗﾌ	Magzemig-Raf
+MACHINE		20	ｼｸﾞﾉｰﾐｭｰﾙ	Signomule
+MACHINE		20	ﾛｸﾞﾚﾝ･ﾛｰ	Rogren-Rau
+MACHINE		20	ｾﾞﾝﾄﾗｰﾃﾞｨ兵	Zentradi Soldier
+MACHINE		20	ﾒﾙﾄﾗﾝﾃﾞｨ兵	Meltrandi Soldier
+MACHINE		20	ﾉﾌﾟﾃｨ･ﾊﾞｶﾞﾆｽ	Nupetiet-Vergnitzs
+MACHINE		20	ｹｱﾄﾞｳﾙ･ﾏｸﾞﾄﾞﾐﾗ	Quiltra-Magdomilla
+MACHINE		20	ｽｳﾞｧｰﾙ･ｻﾗﾝ	Thuverl-Salan
+MACHINE		20	ｷﾙﾄﾗ･ｷﾙｴｰﾙ	Quiltra-Queleual
+MACHINE		20	ｾﾞﾝﾄﾗﾝ中型砲艦	Zentran Gunboat
+MACHINE		20	ｾﾞﾝﾄﾗﾝ斥候艦	Zentran Scout Ship
+MACHINE		20	ﾒﾙﾄﾗﾝ艦隊旗艦	Meltran Flagship
+MACHINE		20	ﾒﾙﾄﾗﾝ標準戦艦	Meltran Battleship
+MACHINE		20	ﾒﾙﾄﾗﾝ強襲揚陸艦	Meltran Lander
+MACHINE		20	ﾒﾙﾄﾗﾝ大型ﾌﾘｹﾞｰﾄ艦	Meltran Frigate
+MACHINE		20	ﾒﾙﾄﾗﾝ高速巡航艦	Meltran Cruiser
+MACHINE		20	ﾒﾙﾄﾗﾝ中型砲艦	Meltran Gunboat
+MACHINE		20	ﾒﾙﾄﾗﾝ斥候艦	Meltran Scout Ship
+MACHINE		20	ﾏﾙﾄﾞｩｰｸ艦隊旗艦	Marduk Flagship
+MACHINE		20	ﾏﾙﾄﾞｩｰｸ大型戦艦	Marduk Battleship
+MACHINE		20	ﾏﾙﾄﾞｩｰｸ中型戦艦	Marduk Mid Ship
+MACHINE		20	ﾏﾙﾄﾞｩｰｸ斥候艦	Marduk Scout Ship
+MACHINE		20	ｳﾞﾗﾄﾞ=ﾃﾞｨｻﾞﾙｽ	Vlad Dizarus
+MACHINE		20	ｽﾊﾟﾙﾀﾝ Evo	Spartan Evo
+MACHINE		20	ｳﾞｧﾙｷﾘｰ	Valkyrie
+MACHINE		20	ｽｰﾊﾟｰｳﾞｧﾙｷﾘｰ	Super Valkyrie
+MACHINE		20	ｱｰﾏｰﾄﾞｳﾞｧﾙｷﾘｰ	Armored Valkyrie
+MACHINE		20	ｱﾀｯｸｳﾞｧﾙｷﾘｰ	Attack Valkyrie
+MACHINE		20	複座型訓練機	2-Seat Trainer
+MACHINE		20	偵察機	Recon Plane
+MACHINE		20	ﾗｲﾄﾆﾝｸﾞⅢ	Lightning III
+MACHINE		20	ｳﾞｧﾙｷﾘｰⅡ	Valkyrie II
+MACHINE		20	ｽｰﾊﾟｰ･ｱｰﾑﾄﾞ･ﾊﾟｯｸ	Super Armed Pack
+MACHINE		20	ｲｶﾛｽ	Icarus
+MACHINE		20	ｾﾞﾝﾄﾗﾃﾞｨｱﾝｳﾞｧﾙｷﾘｰ	Zentran Valkyrie
+MACHINE		20	ｻﾝﾀﾞｰﾎﾞﾙﾄ	Thunderbolt
+MACHINE		20	ﾌﾙｱｰﾏｰﾄﾞ･ｻﾝﾀﾞｰﾎﾞﾙﾄ	Full Armor T-bolt
+MACHINE		20	ｻｳﾝﾄﾞﾌﾞｰｽﾀｰ装備型	Sound Booster
+MACHINE		20	ﾅｲﾄﾒｱ	Nightmare
+MACHINE		20	ｱﾙﾌｧ1	Alpha 1
+MACHINE		20	ｴｸｽｶﾘﾊﾞｰ	Excalibur
+MACHINE		20	ｵﾒｶﾞ1	Omega 1
+MACHINE		20	ｼｭﾂﾙﾑﾌｫｰｹﾞﾙⅡ	Sturmvogel II
+MACHINE		20	ｴﾙｶﾞｰｿﾞﾙﾝ	Elgerzorene
+MACHINE		20	ﾊﾟﾝﾂｧｰｿﾞﾙﾝ	Panzerzorene
+MACHINE		20	ｻﾞｳﾊﾞｰｹﾞﾗﾝ	Zaubergeran
+MACHINE		20	ﾏｸﾛｽ	Macross
+MACHINE		20	ﾒｶﾞﾛｰﾄﾞ	Megaroad
+MACHINE		20	ｶﾞﾄﾞｩｰﾗ専用機	Gadoola's Own
+MACHINE		20	ﾐﾙﾃﾞｨﾝ専用機	Mildin's Own
+MACHINE		20	ｴﾚﾆｱ専用機	Elenia's Own
+MACHINE		20	ﾅﾃﾞｱ専用機	Nadea's Own
+WEAPON		20	3連ｶﾞﾄﾘﾝｸﾞ･ｶﾞﾝﾎﾟｯﾄﾞ	3-Barrel Gun Pod
+WEAPON		20	ﾏｲｸﾛﾐｻｲﾙ	Micro Missiles
+WEAPON		20	4砲身対空ﾋﾞｰﾑ砲	4-Barrel AA Beam
+WEAPON		20	2砲身対空ﾋﾞｰﾑ砲	2-Barrel AA Beam
+WEAPON		20	1砲身対空ﾋﾞｰﾑ砲	1-Barrel AA Beam
+WEAPON		20	ｱｰﾑﾊﾟﾝﾁ	Arm Punch
+WEAPON		20	2連装ﾋﾞｰﾑｷｬﾉﾝ	Twin Beam Cannon
+WEAPON		20	高機動ﾏｲｸﾛﾐｻｲﾙ	Hi-Mob. Micro Msl.
+WEAPON		20	高速徹甲弾	High-Speed AP Shell
+WEAPON		20	大型ﾊﾝﾄﾞｸﾞﾚﾈｰﾄﾞ	Large Hand Grenade
+WEAPON		20	ｶﾞﾄﾘﾝｸﾞ･ｶﾞﾝﾎﾟｯﾄﾞ	Gatling Gun Pod
+WEAPON		20	固定ｶﾞﾄﾘﾝｸﾞｶﾞﾝ	Fixed Gatling Gun
+WEAPON		20	大型ﾋﾞｰﾑ砲	Large Beam Gun
+WEAPON		20	長距離ﾏｲｸﾛﾐｻｲﾙ	Long-Range Micro M.
+WEAPON		20	ﾚｰﾙｶﾞﾝ	Railgun
+WEAPON		20	ﾚｰｻﾞｰﾋﾞｰﾑ砲（腰）	Laser Beam (Hip)
+WEAPON		20	ﾚｰｻﾞｰﾋﾞｰﾑ砲（肩）	Laser Beam (Shldr)
+WEAPON		20	ﾌﾟﾗｽﾞﾏｽﾋﾟｱ	Plasma Spear
+WEAPON		20	全弾発射	Fire Everything
+WEAPON		20	ﾚｰｻﾞｰﾏｼﾝﾋﾟｽﾄﾙ	Laser Machine Pistol
+WEAPON		20	1砲身対空ﾊﾟﾙｽﾚｰｻﾞｰ砲	1-Barrel AA Laser
+WEAPON		20	長砲身貫通ｶﾞﾝﾎﾟｯﾄﾞ	Long Piercing G.Pod
+WEAPON		20	ｻｳﾝﾄﾞｴﾈﾙｷﾞｰ振動波	Sound Energy Wave
+WEAPON		20	小口径対空ﾋﾞｰﾑ砲	Small AA Beam Gun
+WEAPON		20	4砲身対空ﾊﾟﾙｽﾚｰｻﾞｰ砲	4-Barrel AA Laser
+WEAPON		20	2砲身対空ﾊﾟﾙｽﾚｰｻﾞｰ砲	2-Barrel AA Laser
+WEAPON		20	中口径ﾚｰｻﾞｰ砲	Medium Laser Gun
+WEAPON		20	小口径ﾚｰｻﾞｰ機銃	Small Laser MG
+WEAPON		20	対空ﾋﾞｰﾑ砲	AA Beam Gun
+WEAPON		20	ﾚｰｻﾞｰ機銃	Laser Machine Gun
+WEAPON		20	ﾋﾟﾝﾎﾟｲﾝﾄﾊﾞﾘｱﾊﾟﾝﾁ	Pinpoint B. Punch
+WEAPON		20	ﾚｰｻﾞｰｶﾞﾝ	Laser Gun
+WEAPON		20	ﾋﾞｰﾑ砲	Beam Gun
+WEAPON		20	ｶﾞﾄﾘﾝｺﾞ･ｶﾞﾝﾎﾟｯﾄﾞ	Gatling Gun Pod
+WEAPON		20	反応弾	Reaction Warhead
+WEAPON		20	ﾚｰｻﾞｰ砲	Laser Cannon
+WEAPON		20	12.7mmﾏｼﾝｶﾞﾝ	12.7mm Machine Gun
+WEAPON		20	180mmｸﾞﾚﾈｰﾄﾞ	180mm Grenade
+WEAPON		20	誘導ﾛｹｯﾄ弾	Guided Rocket
+WEAPON		20	火炎放射器	Flamethrower
+WEAPON		20	ｸﾛｰﾊﾝﾄﾞ	Claw Hand
+WEAPON		20	高機動誘導ﾐｻｲﾙ	Hi-Mob. Guided Msl.
+WEAPON		20	ｶﾞﾄﾘﾝｸﾞｶﾞﾝ	Gatling Gun
+WEAPON		20	2連装大口径速射砲	Twin Rapid Cannon
+WEAPON		20	2連装ﾚｰﾙｶﾞﾝ	Twin Railgun
+WEAPON		20	荷電粒子ﾋﾞｰﾑ砲	Particle Beam Gun
+WEAPON		20	対空誘導ﾐｻｲﾙ	AA Guided Missile
+WEAPON		20	ﾋﾞｰﾑｷｬﾉﾝ	Beam Cannon
+WEAPON		20	4連装ﾋﾞｰﾑｷｬﾉﾝ	Quad Beam Cannon
+WEAPON		20	4連ｶﾞﾄﾘﾝｸﾞｶﾞﾝ	Quad Gatling Gun
+WEAPON		20	ｸﾞﾚﾈｰﾄﾞ	Grenade
+WEAPON		20	4連装大口径ｷｬﾉﾝ砲	Quad Heavy Cannon
+WEAPON		20	3連装ﾛｹｯﾄ砲	Triple Rockets
+WEAPON		20	熱核弾頭	Nuclear Warhead
+WEAPON		20	6連装大口径ｷｬﾉﾝ砲	6x Heavy Cannon
+WEAPON		20	8連装中口径ｷｬﾉﾝ砲	8x Medium Cannon
+WEAPON		20	多弾頭ﾐｻｲﾙ	Multi-Warhead Msl.
+WEAPON		20	大型誘導ﾐｻｲﾙ	Large Guided Msl.
+WEAPON		20	3連ﾚｰｻﾞｰ機銃	Triple Laser MG
+WEAPON		20	小口径ﾚｰｻﾞｰ対空機銃	Small AA Laser MG
+WEAPON		20	ｷｯｸ	Kick
+WEAPON		20	ｲﾝﾊﾟｸﾄ･ｷｬﾉﾝ	Impact Cannon
+WEAPON		20	ｲﾝﾊﾟｸﾄ･ｶﾞﾝ	Impact Gun
+WEAPON		20	追尾ﾐｻｲﾙ	Homing Missile
+WEAPON		20	流体ﾌﾟﾗｽﾞﾏ･ｷｬﾉﾝ	Fluid Plasma Cannon
+WEAPON		20	速射ｲﾝﾊﾟｸﾄ･ｷｬﾉﾝ	Rapid Impact Cannon
+WEAPON		20	3砲身ﾚｰｻﾞｰﾊﾟﾙｽｶﾞﾝ	3-Barrel Pulse Gun
+WEAPON		20	速射ｲﾝﾊﾟｸﾄｷｬﾉﾝ	Rapid Impact Cannon
+WEAPON		20	高機動ﾐｻｲﾙ	Hi-Mobility Missile
+WEAPON		20	ｳｨﾝｸﾞ･ｶｯﾀｰ	Wing Cutter
+WEAPON		20	爪	Claw
+WEAPON		20	ｳｨﾝｸﾞｶｯﾀｰ	Wing Cutter
+WEAPON		20	ﾚｰｻﾞｰﾊﾟﾙｽｶﾞﾝ	Laser Pulse Gun
+WEAPON		20	ﾋﾞｰﾑﾗﾝｻｰ	Beam Lancer
+WEAPON		20	ﾋﾞｰﾑｶﾞﾝ	Beam Gun
+WEAPON		20	ﾋﾞｰﾑｸﾞﾚﾈｰﾄﾞ	Beam Grenade
+WEAPON		20	ｲﾝﾊﾟｸﾄｷｬﾉﾝ	Impact Cannon
+WEAPON		20	荷電粒子ﾋﾞｰﾑ	Particle Beam
+WEAPON		20	2連装流体ﾌﾟﾗｽﾞﾏｷｬﾉﾝ	Twin Plasma Cannon
+WEAPON		20	荷電粒子ﾋﾞｰﾑｷｬﾉﾝ	Particle Beam Cannon
+WEAPON		20	ｲﾝﾊﾟｸﾄｶﾞﾄﾘﾝｸﾞｶﾞﾝ	Impact Gatling Gun
+WEAPON		20	3連装ｲﾝﾊﾟｸﾄｷｬﾉﾝ	Triple Impact Cannon
+WEAPON		20	大型ｸﾛｰﾊﾝﾄﾞ	Large Claw Hand
+WEAPON		20	ｲﾝﾊﾟｸﾄｶﾞﾝ	Impact Gun
+WEAPON		20	3連装速射ｲﾝﾊﾟｸﾄｷｬﾉﾝ	Triple Rapid Impact
+WEAPON		20	重ﾌﾞﾗｽﾀｰｶﾞﾝ	Heavy Blaster Gun
+WEAPON		20	大口径ﾌﾞﾗｽﾀｰ	Large Blaster
+WEAPON		20	3砲身ﾚｰｻﾞｰ機銃	3-Barrel Laser MG
+WEAPON		20	2砲身ﾚｰｻﾞｰ機銃	2-Barrel Laser MG
+WEAPON		20	2連装大型機関砲	Twin Autocannon
+WEAPON		20	ﾊﾟﾙｽﾋﾞｰﾑ	Pulse Beam
+WEAPON		20	4砲身対空ﾚｰｻﾞｰ	4-Barrel AA Laser
+WEAPON		20	ﾛｰﾀﾘｰﾐｻｲﾙﾗﾝﾁｬｰ	Rotary Msl. Launcher
+WEAPON		20	ｽﾋﾟﾘﾁｱｽﾊﾟｰｸ砲	Spiritia Spark Gun
+WEAPON		20	伸縮式ｸﾛｰﾊﾝﾄﾞ	Extending Claw
+WEAPON		20	ﾊﾟﾝﾁ	Punch
+WEAPON		20	無反応ﾐｻｲﾙ	Non-Reaction Msl.
+WEAPON		20	火炎放射	Flame Blast
+WEAPON		20	生体ﾚｰｻﾞｰ	Bio Laser
+WEAPON		20	ｿﾆｯｸｶｯﾀｰ	Sonic Cutter
+TEAM		17	斥候隊本体	Main Scouts
+TEAM		17	斥候隊01	Scouts 01
+TEAM		17	斥候隊02	Scouts 02
+TEAM		17	斥候隊03	Scouts 03
+TEAM		17	ｱｰｸｴﾝｼﾞｪﾙｽﾞ	Archangels
+TEAM		17	ﾌﾞﾗｲﾄｱｲｽﾞ	Bright Eyes
+TEAM		17	ﾕﾆｳﾞｧｰｻﾙﾅｯﾂ	Universal Nuts
+TEAM		17	ﾌﾞﾗｯﾃﾞｨｰﾛｰｾﾞｽ	Bloody Roses
+TEAM		17	ﾌﾚｲﾑﾌｫｰｽ	Flame Force
+TEAM		17	ﾌﾞﾗｯｸﾅｲﾂ	Black Knights
+TEAM		17	ﾐﾗｰｼﾞｭｳﾞｧｲﾊﾟｰｽﾞ	Mirage Vipers
+TEAM		17	ﾄﾞﾗｺﾞﾝﾌｧﾝｸﾞｽ	Dragon Fangs
+TEAM		17	ｼｭｰﾃｨﾝｸﾞｽﾀｰｽﾞ	Shooting Stars
+TEAM		17	ｽﾀｰﾗｲﾂ	Starlights
+TEAM		17	ｳﾞｧﾘｱﾝﾄｾｲｳﾞｧｰｽﾞ	Valiant Saviors
+TEAM		17	ﾜｰﾙｳｨﾝﾄﾞ	Whirlwind
+TEAM		17	ﾙﾅﾃｨｯｸﾗﾝｻｰｽﾞ	Lunatic Lancers
+TEAM		17	ｼｬｲﾆﾝｸﾞｲｰｸﾞﾙｽ	Shining Eagles
+TEAM		17	ｿﾆｯｸｳｨﾝｸﾞｽ	Sonic Wings
+TEAM		17	ﾎﾜｲﾄｴｲｾｽ	White Aces
+TEAM		17	ﾏｲﾃｨｰﾊﾞｰｽﾞ	Mighty Birds
+TEAM		17	ｼﾙｴｯﾄｲﾝﾊﾟﾙｽ	Silhouette Imp.
+TEAM		17	ｽﾄｰﾑﾗｲﾀﾞｰｽﾞ	Storm Riders
+TEAM		17	ﾌﾞﾗｲﾝﾄﾞｶﾞｰﾃﾞｨｱﾝｽﾞ	Blind Guardians
+TEAM		17	ｾﾞﾝﾄﾗｰﾃﾞｨ指揮部隊	Zentradi Command
+TEAM		17	ｾﾞﾝﾄﾗｰﾃﾞｨ部隊	Zentradi Squad
+TEAM		17	ｽｳﾞｧｰﾙ･ｻﾗﾝ	Thuverl-Salan
+TEAM		17	ｷﾙﾄﾗ･ｹﾙｴｰﾙ	Quiltra-Queleual
+TEAM		17	SDF-1 ﾏｸﾛｽ	SDF-1 Macross
+TEAM		17	ﾐﾙﾃﾞｨﾝ部隊	Mildin's Squad
+TEAM		17	ﾃﾞｽﾄﾛｲﾄﾞ指揮部隊	Destroid Command
+TEAM		17	ﾃﾞｽﾄﾛｲﾄﾞ部隊	Destroid Squad
+TEAM		17	ﾊﾟﾙﾂｧｰ部隊	Paltzer's Squad
+TEAM		17	ﾐﾙﾃﾞｨﾝ93881	Mildin 93881
+TEAM		17	ｴﾚﾆｱ艦	Elenia's Ship
+TEAM		17	ﾒﾙﾄﾗﾝﾃﾞｨ部隊	Meltrandi Squad
+TEAM		17	ﾍﾞﾘｱﾙ指揮戦艦	Belial's Ship
+TEAM		17	ｶﾞﾄﾞｩｰﾗ部隊	Gadoola's Squad
+TEAM		17	ｾﾞﾝﾄﾗﾝ部隊	Zentran Squad
+TEAM		17	ｴﾚﾆｱ部隊	Elenia's Squad
+TEAM		17	ｶﾚﾅ部隊	Karena's Squad
+TEAM		17	ｴﾚﾆｱ･ｼｭﾚｲﾇ	Elenia Schreine
+TEAM		17	ﾘｯｸ･ｳｫﾙｼｭ	Rick Walsh
+TEAM		17	ﾌﾟﾚｲﾔｰ4	Player 4
+TEAM		17	ﾌﾟﾚｲﾔｰ5	Player 5
+TEAM		17	ﾌﾟﾚｲﾔｰ6	Player 6
+TEAM		17	ﾌﾟﾚｲﾔｰ7	Player 7
+TEAM		17	ﾌﾟﾚｲﾔｰ8	Player 8
+TEAM		17	ﾌﾟﾚｲﾔｰ9	Player 9
+TEAM		17	ﾌﾟﾚｲﾔｰ10	Player 10
+TEAM		17	ﾌﾟﾚｲﾔｰ11	Player 11
+TEAM		17	ﾌﾟﾚｲﾔｰ12	Player 12
+TEAM		17	ﾌﾟﾚｲﾔｰ13	Player 13
+TEAM		17	ﾌﾟﾚｲﾔｰ14	Player 14
+TEAM		17	ﾌﾟﾚｲﾔｰ15	Player 15
+TEAM		17	ﾌﾟﾚｲﾔｰ16	Player 16
+TEAM		17	ﾌﾟﾚｲﾔｰ17	Player 17
+TEAM		17	ﾌﾟﾚｲﾔｰ18	Player 18
+TEAM		17	ﾌﾟﾚｲﾔｰ19	Player 19
+TEAM		17	ﾌﾟﾚｲﾔｰ20	Player 20
+TEAM		17	ﾌﾟﾚｲﾔｰ21	Player 21
+TEAM		17	ﾌﾟﾚｲﾔｰ22	Player 22
+TEAM		17	ﾌﾟﾚｲﾔｰ23	Player 23
+TEAM		17	ﾌﾟﾚｲﾔｰ24	Player 24
+TEAM		17	ﾌﾟﾚｲﾔｰ25	Player 25
+TEAM		17	ﾌﾟﾚｲﾔｰ26	Player 26
+TEAM		17	ﾌﾟﾚｲﾔｰ27	Player 27
+TEAM		17	ﾌﾟﾚｲﾔｰ28	Player 28
+TEAM		17	ﾌﾟﾚｲﾔｰ29	Player 29
+TEAM		17	ﾌﾟﾚｲﾔｰ30	Player 30
+TEAM		17	ﾌﾟﾚｲﾔｰ31	Player 31
+TEAM		17	ﾌﾟﾚｲﾔｰ32	Player 32
+TEAM		17	ﾌﾟﾚｲﾔｰ33	Player 33
+TEAM		17	ﾌﾟﾚｲﾔｰ34	Player 34
+TEAM		17	ﾌﾟﾚｲﾔｰ35	Player 35
+TEAM		17	ﾌﾟﾚｲﾔｰ36	Player 36
+TEAM		17	ﾌﾟﾚｲﾔｰ37	Player 37
+TEAM		17	ﾌﾟﾚｲﾔｰ38	Player 38
+TEAM		17	ﾌﾟﾚｲﾔｰ39	Player 39
+TEAM		17	ﾌﾟﾚｲﾔｰ40	Player 40
+TEAM		17	ﾌﾟﾚｲﾔｰ41	Player 41
+TEAM		17	竜馬・栖川	Ryoma Sugawa
+TEAM		17	ﾀｰｹﾞｯﾄ･ｺﾞｰｽﾄ	Target Ghost
+TEAM		17	ﾅﾃﾞｱ部隊	Nadea's Squad
+TEAM		17	ﾙﾁｱﾉ部隊	Luciano's Squad
+TEAM		17	ﾊﾟﾙﾂｧｰ艦隊	Paltzer's Fleet
+TEAM		17	ｳﾞﾗﾄﾞ親衛部隊	Vlad Guard
+TEAM		17	ｳﾞﾗﾄﾞ突撃艦隊	Vlad Fleet
+TEAM		17	ｶﾚﾅ精鋭部隊	Karena's Elite
+TEAM		17	ﾍﾞﾘｱﾙ艦隊	Belial's Fleet
+TEAM		17	ｾﾞﾝﾄﾗﾝ投降艦隊	Zentran Allies
+TEAM		17	ｴﾚﾆｱ艦隊	Elenia's Fleet
+TEAM		17	ﾒﾙﾄﾗﾝ投降艦隊	Meltran Allies
+TEAM		17	ｳﾞﾗﾄﾞ要塞防衛部隊	Vlad Defenders
+TEAM		17	ｶﾞﾄﾞｩｰﾗ精鋭部隊	Gadoola's Elite
+TEAM		17	ｳﾞﾗﾄﾞ=ﾃﾞｨｻﾞﾙｽ	Vlad Dizarus
+CHARA1	1	16	竜馬	Ryoma
+CHARA1	2	16	ルーベラン	Ruberan
+CHARA1	3	16	ギメルシュ	Gimelsh
+CHARA1	4	16	ファリーナ	Farina
+CHARA1	5	16	美樹	Miki
+CHARA1	6	16	キャンディス	Candice
+CHARA1	7	16	フランチェスカ	Francesca
+CHARA1	8	16	エレニア	Elenia
+CHARA1	9	16	ミルディン	Mildin
+CHARA1	10	16	ヴィニー	Vinnie
+CHARA1	11	16	リリア	Lilia
+CHARA1	12	16	カレン	Karen
+CHARA1	13	16	アニス	Anis
+CHARA1	14	16	アヴィドール	Avidor
+CHARA1	15	16	リック	Rick
+CHARA1	16	16	ＤＣ	DC
+CHARA1	17	16	ヤコブ	Jacob
+CHARA1	18	16	スティーン	Steen
+CHARA1	19	16	アンドレ	Andre
+CHARA1	20	16	ケネス	Kenneth
+CHARA1	21	16	キャロル	Carol
+CHARA1	22	16	スザンナ	Susanna
+CHARA1	23	16	サラ	Sarah
+CHARA1	24	16	ジェイジェイ	JJ
+CHARA1	25	16	ラファエル	Raphael
+CHARA1	26	16	フィル	Phil
+CHARA1	27	16	ピート	Pete
+CHARA1	28	16	ロブ	Rob
+CHARA1	29	16	アーサー	Arthur
+CHARA1	30	16	リチャード	Richard
+CHARA1	31	16	グラハム	Graham
+CHARA1	32	16	ダグラス	Douglas
+CHARA1	33	16	ニック	Nick
+CHARA1	34	16	クリヴ	Clive
+CHARA1	35	16	ティナ	Tina
+CHARA1	36	16	ピーター	Peter
+CHARA1	37	16	アンソニー	Anthony
+CHARA1	38	16	トレイシー	Tracy
+CHARA1	39	16	フュージ	Fudge
+CHARA1	40	16	グウェン	Gwen
+CHARA1	41	16	ルナ	Luna
+CHARA1	42	16	サイモン	Simon
+CHARA1	43	16	フィッシュ	Fish
+CHARA1	44	16	スティーヴ	Steve
+CHARA1	45	16	マーク	Mark
+CHARA1	46	16	ミック	Mick
+CHARA1	47	16	スティーブ	Steve
+CHARA1	48	16	エリス	Ellis
+CHARA1	49	16	ビル	Bill
+CHARA1	50	16	リッチ	Rich
+CHARA1	51	16	フィル	Phil
+CHARA1	52	16	サファ	Safa
+CHARA1	53	16	アンドリュー	Andrew
+CHARA1	54	16	ミッキー	Mickey
+CHARA1	55	16	コリン	Colin
+CHARA1	56	16	デービッド	David
+CHARA1	57	16	メイ	Mae
+CHARA1	58	16	ベリー	Berry
+CHARA1	59	16	ジョン	John
+CHARA1	60	16	ニール	Neil
+CHARA1	61	16	ジョン	John
+CHARA1	62	16	クリストファー	Christopher
+CHARA1	63	16	ティム	Tim
+CHARA1	64	16	ソレン	Soren
+CHARA1	65	16	マーティン	Martin
+CHARA1	66	16	ゲイリー	Gary
+CHARA1	67	16	グレン	Glenn
+CHARA1	68	16	デニス	Dennis
+CHARA1	69	16	ジム	Jim
+CHARA1	70	16	ミック	Mick
+CHARA1	71	16	トーマス	Thomas
+CHARA1	72	16	ディーン	Dean
+CHARA1	73	16	ミカエル	Mikael
+CHARA1	74	16	リチャード	Richard
+CHARA1	75	16	ブライアン	Brian
+CHARA1	76	16	グレアム	Graeme
+CHARA1	77	16	デヴィッド	David
+CHARA1	78	16	マルコム	Malcolm
+CHARA1	79	16	システィーナ	Sistina
+CHARA1	80	16	フロリー	Florie
+CHARA1	81	16	リゼ	Lise
+CHARA1	82	16	サイモン	Simon
+CHARA1	83	16	タイ	Tai
+CHARA1	84	16	ハン	Han
+CHARA1	85	16	タイ	Tai
+CHARA1	86	16	ジーン・Ｊ	Jean J.
+CHARA1	87	16	ジーン・Ａ	Jean A.
+CHARA1	88	16	マイケル	Michael
+CHARA1	89	16	パスカル	Pascal
+CHARA1	90	16	ヘレネ	Helene
+CHARA1	91	16	クラウディア	Claudia
+CHARA1	92	16	テス	Tess
+CHARA1	93	16	マイケル	Michael
+CHARA1	94	16	ジョン	Jon
+CHARA1	95	16	ジョン	Jon
+CHARA1	96	16	テレンス	Terence
+CHARA1	97	16	アリス	Alice
+CHARA1	98	16	ベニー	Benny
+CHARA1	99	16	ヤン	Jan
+CHARA1	100	16	ジョン	John
+CHARA1	101	16	イアン	Ian
+CHARA1	102	16	アルテミス	Artemis
+CHARA1	103	16	ジョン	Jon
+CHARA1	104	16	クリス	Criss
+CHARA1	105	16	スティーブ	Steve
+CHARA1	106	16	アンディ	Andy
+CHARA1	107	16	アレン	Allen
+CHARA1	108	16	ロッド	Rod
+CHARA1	109	16	ピート	Pete
+CHARA1	110	16	ヴァージニア	Virginia
+CHARA1	111	16	ジョニー リー	Johnny Lee
+CHARA1	112	16	クリス	Chris
+CHARA1	113	16	ファビオ	Fabio
+CHARA1	114	16	ルカ	Luca
+CHARA1	115	16	アレックス	Alex
+CHARA1	116	16	ダニエル	Daniel
+CHARA1	117	16	ピート	Pete
+CHARA1	118	16	エリー	Ellie
+CHARA1	119	16	フローレンス	Florence
+CHARA1	120	16	ロバート	Robert
+CHARA1	121	16	テツヲ	Tetsuo
+CHARA1	122	16	由利子	Yuriko
+CHARA1	123	16	ケリー	Kerry
+CHARA1	124	16	ロビー	Robby
+CHARA1	125	16	リッチー	Richie
+CHARA1	126	16	カタリナ	Katarina
+CHARA1	127	16	ジョン	John
+CHARA1	128	16	ディノ	Dino
+CHARA1	129	16	ヴィヴィアン	Vivian
+CHARA1	130	16	法子	Noriko
+CHARA1	131	16	ディブ	Dave
+CHARA1	132	16	フィル	Phil
+CHARA1	133	16	マイケル	Michael
+CHARA1	134	16	ロブ	Rob
+CHARA1	135	16	マイケル	Michael
+CHARA1	136	16	トーマス	Thomas
+CHARA1	137	16	アンナ・マリー	Anna Marie
+CHARA1	138	16	ジェーン	Jane
+CHARA1	139	16	マーク	Mark
+CHARA1	140	16	メリー	Mary
+CHARA1	141	16	ジェイソン	Jason
+CHARA1	142	16	ラッセル	Russell
+CHARA1	143	16	ハリー	Harry
+CHARA1	144	16	ピート	Pete
+CHARA1	145	16	マイク	Mike
+CHARA1	146	16	ダレン	Darren
+CHARA1	147	16	エリザベス	Elizabeth
+CHARA1	148	16	フランクリン	Franklin
+CHARA1	149	16	ジェレミー	Jeremy
+CHARA1	150	16	チャッド	Chad
+CHARA1	151	16	ジェイソン	Jason
+CHARA1	152	16	レイン	Layne
+CHARA1	153	16	ブラッド	Brad
+CHARA1	154	16	フレッド	Fred
+CHARA1	155	16	ジェスイーノ	Jesuino
+CHARA1	156	16	ラーズ	Lars
+CHARA1	157	16	ロン	Ron
+CHARA1	158	16	マリア	Maria
+CHARA1	159	16	ルシアン	Lucien
+CHARA1	160	16	トレント	Trent
+CHARA1	161	16	ウェイン	Wayne
+CHARA1	162	16	ﾊﾙ･ｽﾄﾘﾝｸﾞﾌｪﾛｰ	Hal Stringfellow
+CHARA1	163	16	ジョン	John
+CHARA1	164	16	ジミー	Jimmy
+CHARA1	165	16	ハーシュ	Hirsh
+CHARA1	166	16	ゲイリー	Gary
+CHARA1	167	16	リーフ	Leif
+CHARA1	168	16	ロブ	Rob
+CHARA1	169	16	アドルフォ	Adolfo
+CHARA1	170	16	ジェイ	Jay
+CHARA1	171	16	マイケル	Michael
+CHARA1	172	16	ジョン	John
+CHARA1	173	16	ヴィタリ	Vitalij
+CHARA1	174	16	ロジャー	Roger
+CHARA1	175	16	ジョン	John
+CHARA1	176	16	ケヴィン	Kevin
+CHARA1	177	16	マイク	Mike
+CHARA1	178	16	テディー	Teddy
+CHARA1	179	16	フレドリック	Fredrik
+CHARA1	180	16	エリック	Erik
+CHARA1	181	16	ビョルン	Bjorn
+CHARA1	182	16	ヨナス	Jonas
+CHARA1	183	16	ティノ	Tino
+CHARA1	184	16	クリス	Chris
+CHARA1	185	16	デニス	Dennis
+CHARA1	186	16	ブルース	Bruce
+CHARA1	187	16	ユーノ	Juno
+CHARA1	188	16	ｸﾞﾚｺﾞｰﾙ･ｳﾞｧﾝ･ﾃﾞ	Gregoor van de
+CHARA1	189	16	フランク	Frank
+CHARA1	190	16	マルセル	Marcel
+CHARA1	191	16	ﾈｨｻﾞﾝ･ｳﾞｧﾝ･ﾃﾞ	Nathan van de
+CHARA1	192	16	バーレンド	Barend
+CHARA1	193	16	ハンズィ	Hansi
+CHARA1	194	16	アンドレ	Andre
+CHARA1	195	16	マーカス	Marcus
+CHARA1	196	16	トーマス	Thomas
+CHARA1	197	16	ジョン	Jon
+CHARA1	198	16	マシュー	Matthew
+CHARA1	199	16	ランダル	Randall
+CHARA1	200	16	デイヴ	Dave
+CHARA1	201	16	リッチー	Richey
+CHARA1	202	16	ジーン	Gene
+CHARA1	203	16	ｾﾞﾝﾄﾗｰﾃﾞｨ兵	Zentradi
+CHARA1	204	16	ｾﾞﾝﾄﾗｰﾃﾞｨ兵	Zentradi
+CHARA1	205	16	ｾﾞﾝﾄﾗｰﾃﾞｨ兵	Zentradi
+CHARA1	206	16	ｾﾞﾝﾄﾗｰﾃﾞｨ兵	Zentradi
+CHARA1	207	16	ｾﾞﾝﾄﾗｰﾃﾞｨ部隊長	Zentradi Leader
+CHARA1	208	16	ｾﾞﾝﾄﾗｰﾃﾞｨ部隊長	Zentradi Leader
+CHARA1	209	16	ｾﾞﾝﾄﾗｰﾃﾞｨ部隊長	Zentradi Leader
+CHARA1	210	16	ｾﾞﾝﾄﾗｰﾃﾞｨ部隊長	Zentradi Leader
+CHARA1	211	16	ﾒﾙﾄﾗﾝﾃﾞｨ兵	Meltrandi
+CHARA1	212	16	ﾒﾙﾄﾗﾝﾃﾞｨ兵	Meltrandi
+CHARA1	213	16	ﾒﾙﾄﾗﾝﾃﾞｨ兵	Meltrandi
+CHARA1	214	16	ﾒﾙﾄﾗﾝﾃﾞｨ兵	Meltrandi
+CHARA1	215	16	ﾒﾙﾄﾗﾝﾃﾞｨ部隊長	Meltran Leader
+CHARA1	216	16	ﾒﾙﾄﾗﾝﾃﾞｨ部隊長	Meltran Leader
+CHARA1	217	16	ﾒﾙﾄﾗﾝﾃﾞｨ部隊長	Meltran Leader
+CHARA1	218	16	ﾒﾙﾄﾗﾝﾃﾞｨ部隊長	Meltran Leader
+CHARA1	219	16	ミルディン93881	Mildin 93881
+CHARA1	220	16	ｶﾞﾄﾞｩｰﾗ93882	Gadoola 93882
+CHARA1	221	16	パルツァー55867	Paltzer 55867
+CHARA1	222	16	ベリアル33579	Belial 33579
+CHARA1	223	16	エレニア10256	Elenia 10256
+CHARA1	224	16	カレナ18639	Karena 18639
+CHARA1	225	16	ナデア13863	Nadea 13863
+CHARA1	226	16	ルチアノ15346	Luciano 15346
+CHARA1	227	16	ヴラド	Vlad
+CHARA1	228	16	統合軍隊員	U.N. Soldier
+CHARA1	229	16	統合軍隊員	U.N. Soldier
+CHARA1	230	16	統合軍部隊長	U.N. Leader
+CHARA1	231	16	統合軍部隊長	U.N. Leader
+CHARA1	232	16	PlaneTV!局員	PlaneTV! Crew
+CHARA1	233	16	GAMER	GAMER
+CHARA2	1	16	栖川	Sugawa
+CHARA2	2	16	ヴァレンタイン	Valentine
+CHARA2	3	16	マルドレイク	Maldrake
+CHARA2	4	16	マッケニット	McKennit
+CHARA2	5	16	幸村	Yukimura
+CHARA2	6	16	フェノミナ	Phenomena
+CHARA2	7	16	エランツ	Erantz
+CHARA2	8	16	シュレイヌ	Schreine
+CHARA2	9	16	コード	Code
+CHARA2	10	16	ケイ	Kay
+CHARA2	11	16	マクレーン	McLean
+CHARA2	12	16	フォリナー	Foriner
+CHARA2	13	16	ハスラム	Haslam
+CHARA2	14	16	バウマン	Baumann
+CHARA2	15	16	ウォルシュ	Walsh
+CHARA2	16	16	クーパー	Cooper
+CHARA2	17	16	キエール	Kjaer
+CHARA2	18	16	モーゲンセン	Mogensen
+CHARA2	19	16	アンダーセン	Andersen
+CHARA2	20	16	オールセン	Olsen
+CHARA2	21	16	ティタム	Tatum
+CHARA2	22	16	テン	Tenn
+CHARA2	23	16	オブライエン	O'Brien
+CHARA2	24	16	ウィリアムズ	Williams
+CHARA2	25	16	ラッド	Rudd
+CHARA2	26	16	コリンズ	Collins
+CHARA2	27	16	タウンゼント	Townshend
+CHARA2	28	16	ウィンター	Winter
+CHARA2	29	16	ポリーニ	Pollini
+CHARA2	30	16	エヴァンス	Evans
+CHARA2	31	16	ヘンダーソン	Henderson
+CHARA2	32	16	ペリー	Perry
+CHARA2	33	16	バレット	Barrett
+CHARA2	34	16	ノーラン	Nolan
+CHARA2	35	16	リリー	Riley
+CHARA2	36	16	ギー	Gee
+CHARA2	37	16	プローマン	Plowman
+CHARA2	38	16	ヒッティングス	Hitchings
+CHARA2	39	16	スミス	Smith
+CHARA2	40	16	ローズ	Rose
+CHARA2	41	16	オーステン	Austen
+CHARA2	42	16	ウィリアムズ	Williams
+CHARA2	43	16	@	@
+CHARA2	44	16	ロザリー	Rothery
+CHARA2	45	16	ケリー	Kelly
+CHARA2	46	16	ポインター	Pointer
+CHARA2	47	16	ホーガス	Hogarth
+CHARA2	48	16	ハヴィル	Havill
+CHARA2	49	16	ベレンズ	Berends
+CHARA2	50	16	ベレンズ	Berends
+CHARA2	51	16	アントリノ	Antolino
+CHARA2	52	16	アントリノ	Antolino
+CHARA2	53	16	ラティマー	Latimer
+CHARA2	54	16	シモンズ	Simmonds
+CHARA2	55	16	バース	Bass
+CHARA2	56	16	ペイトン	Paton
+CHARA2	57	16	マッケンナ	McKenna
+CHARA2	58	16	フィリップス	Phillips
+CHARA2	59	16	エクセポリアス	Xepoleas
+CHARA2	60	16	パントン	Panton
+CHARA2	61	16	バートン	Burton
+CHARA2	62	16	バック	Buck
+CHARA2	63	16	クリステンセン	Christensen
+CHARA2	64	16	フリス	Friis
+CHARA2	65	16	ニールセン	Nielsen
+CHARA2	66	16	チャンバース	Chambers
+CHARA2	67	16	マクローレン	McLaren
+CHARA2	68	16	ムリン	Mullin
+CHARA2	69	16	リザック	Rezek
+CHARA2	70	16	トゥリンブル	Trimble
+CHARA2	71	16	クラウス	Klaus
+CHARA2	72	16	マーカス	Marcus
+CHARA2	73	16	アーランドソン	Erlandsson
+CHARA2	74	16	ハーヴェイ	Harvey
+CHARA2	75	16	ガランド	Gulland
+CHARA2	76	16	テイラー	Taylor
+CHARA2	77	16	オバーリー	Oberle
+CHARA2	78	16	ベネット	Bennett
+CHARA2	79	16	ウルセット	Ulset
+CHARA2	80	16	ドリス	Doris
+CHARA2	81	16	マイトナー	Meitner
+CHARA2	82	16	クルー	Crew
+CHARA2	83	16	ウォン	Wong
+CHARA2	84	16	メイ	May
+CHARA2	85	16	シン	Shin
+CHARA2	86	16	ゴールドマン	Goldman
+CHARA2	87	16	ガジェット	Gadget
+CHARA2	88	16	ジョーンズ	Jones
+CHARA2	89	16	ウォスリッチ	Wozlich
+CHARA2	90	16	ハーノイ	Harnoy
+CHARA2	91	16	リトルフィールド	Littlefield
+CHARA2	92	16	ソフィーラ	Sophira
+CHARA2	93	16	ダンフォード	Dunford
+CHARA2	94	16	タウト	Tout
+CHARA2	95	16	キャンプ	Camp
+CHARA2	96	16	サリヴァン	Sullivan
+CHARA2	97	16	ウェブスター	Webster
+CHARA2	98	16	スドベルグ	Soderberg
+CHARA2	99	16	グランウィック	Granwick
+CHARA2	100	16	レヴィン	Leven
+CHARA2	101	16	ホーグランド	Haugland
+CHARA2	102	16	サラサーテ	Sarasate
+CHARA2	103	16	オリヴァ	Oliva
+CHARA2	104	16	オリヴァ	Oliva
+CHARA2	105	16	モーズ	Morse
+CHARA2	106	16	ウェスト	West
+CHARA2	107	16	スローン	Sloan
+CHARA2	108	16	モーゲンスタイン	Morgenstein
+CHARA2	109	16	シンフィールド	Sinfield
+CHARA2	110	16	ウルフ	Woolf
+CHARA2	111	16	ミドルトン	Middleton
+CHARA2	112	16	キャファリー	Caffery
+CHARA2	113	16	リオネ	Lione
+CHARA2	114	16	トゥリリ	Turilli
+CHARA2	115	16	スタロポリ	Staropoli
+CHARA2	116	16	カーボネラ	Carbonera
+CHARA2	117	16	トレワヴァス	Trewavas
+CHARA2	118	16	ナイ	Nye
+CHARA2	119	16	ナイト	Knight
+CHARA2	120	16	フランツ	Franz
+CHARA2	121	16	鮫島	Samejima
+CHARA2	122	16	河本	Kawamoto
+CHARA2	123	16	リヴグレン	Livgren
+CHARA2	124	16	スタインハート	Steinhardt
+CHARA2	125	16	ウィリアムス	Williams
+CHARA2	126	16	ﾛｯｹﾝﾌｨｰﾙﾄﾞ	Rockenfield
+CHARA2	127	16	エレファンテ	Elefante
+CHARA2	128	16	エレファンテ	Elefante
+CHARA2	129	16	ミラー	Miller
+CHARA2	130	16	人見	Hitomi
+CHARA2	131	16	ホープ	Hope
+CHARA2	132	16	イハート	Ehart
+CHARA2	133	16	ロメオ	Romeo
+CHARA2	134	16	タイラー	Tyler
+CHARA2	135	16	ピネーラ	Pinnella
+CHARA2	136	16	ミラー	Miller
+CHARA2	137	16	ホースリー	Horsley
+CHARA2	138	16	ホースリー	Horsley
+CHARA2	139	16	スローター	Slaughter
+CHARA2	140	16	ウィンター	Winter
+CHARA2	141	16	ルロ	Rullo
+CHARA2	142	16	アレン	Allen
+CHARA2	143	16	ヘス	Hess
+CHARA2	144	16	レスペランス	Lesperance
+CHARA2	145	16	ジオネット	Gionet
+CHARA2	146	16	スミス	Smith
+CHARA2	147	16	ランベルト	Lambert
+CHARA2	148	16	アーヴィン	Irvin
+CHARA2	149	16	オズボーン	Osborne
+CHARA2	150	16	ギブソン	Gibson
+CHARA2	151	16	リングル	Ringle
+CHARA2	152	16	アーヴィング	Irving
+CHARA2	153	16	カイザー	Kaiser
+CHARA2	154	16	ヘンドリックス	Hendrix
+CHARA2	155	16	デロザス	Derosas
+CHARA2	156	16	バウヴィング	Bowving
+CHARA2	157	16	ヘンドリックス	Hendrix
+CHARA2	158	16	アミリアン	Amilian
+CHARA2	159	16	マテウソン	Matheson
+CHARA2	160	16	ガードナー	Gardner
+CHARA2	161	16	ガードナー	Gardner
+CHARA2	162	16	インブリー	Imbrie
+CHARA2	163	16	ファノン	Fannon
+CHARA2	164	16	ワルドー	Waldo
+CHARA2	165	16	ガードナー	Gardner
+CHARA2	166	16	シェア	Shea
+CHARA2	167	16	ソービ	Sorbye
+CHARA2	168	16	ウィルンジョン	Wullenjohn
+CHARA2	169	16	ラゾ	Lazo
+CHARA2	170	16	ナニア	Nania
+CHARA2	171	16	マレン	Mullen
+CHARA2	172	16	ベーガー	Berger
+CHARA2	173	16	クープリ	Kuprij
+CHARA2	174	16	スタフルバッハ	Staffelbach
+CHARA2	175	16	ウェスト	West
+CHARA2	176	16	チャウン	Chown
+CHARA2	177	16	テラーナ	Terrana
+CHARA2	178	16	モーラー	Moller
+CHARA2	179	16	キューイング	Kewing
+CHARA2	180	16	グランディン	Grandin
+CHARA2	181	16	ホルムクウィスト	Holmqvist
+CHARA2	182	16	ハグ	Hagg
+CHARA2	183	16	トロイ	Troy
+CHARA2	184	16	トロイ	Troy
+CHARA2	185	16	ストラットン	Stratton
+CHARA2	186	16	ビスランド	Bisland
+CHARA2	187	16	フィルモア	Fillmore
+CHARA2	188	16	ルー	Loo
+CHARA2	189	16	ファーバー	Faber
+CHARA2	190	16	クーネン	Coenen
+CHARA2	191	16	ウー	Wouw
+CHARA2	192	16	トロンプ	Tromp
+CHARA2	193	16	キアシュ	Kursch
+CHARA2	194	16	オルブリッチ	Olbrich
+CHARA2	195	16	ズィーペン	Siepen
+CHARA2	196	16	スタッシュ	Stauch
+CHARA2	197	16	シェイファー	Schaffer
+CHARA2	198	16	バーロゥ	Barlow
+CHARA2	199	16	ショウバー	Shawver
+CHARA2	200	16	アベル	Abell
+CHARA2	201	16	スィキアリィ	Secchiari
+CHARA2	202	16	アダム	Adam
+CHARA2	203	16	@	@
+CHARA2	204	16	@	@
+CHARA2	205	16	@	@
+CHARA2	206	16	@	@
+CHARA2	207	16	@	@
+CHARA2	208	16	@	@
+CHARA2	209	16	@	@
+CHARA2	210	16	@	@
+CHARA2	211	16	@	@
+CHARA2	212	16	@	@
+CHARA2	213	16	@	@
+CHARA2	214	16	@	@
+CHARA2	215	16	@	@
+CHARA2	216	16	@	@
+CHARA2	217	16	@	@
+CHARA2	218	16	@	@
+CHARA2	219	16	@	@
+CHARA2	220	16	@	@
+CHARA2	221	16	@	@
+CHARA2	222	16	@	@
+CHARA2	223	16	@	@
+CHARA2	224	16	@	@
+CHARA2	225	16	@	@
+CHARA2	226	16	@	@
+CHARA2	227	16	ディザルス	Dizarus
+CHARA2	228	16	@	@
+CHARA2	229	16	@	@
+CHARA2	230	16	@	@
+CHARA2	231	16	@	@
+CHARA2	232	16	@	@
+CHARA2	233	16	@	@
